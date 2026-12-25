@@ -1,5 +1,3 @@
-## Hi there 👋
-
 # Hi, I'm Ketki 👋
 
 ![visitors](https://komarev.com/ghpvc/?username=kthakre9&style=flat&label=visitors)
