@@ -2,7 +2,7 @@
 
 ![visitors](https://komarev.com/ghpvc/?username=kthakre9&style=flat&label=visitors)
 
-I'm a frontend engineer with 11 years of experience in React and TypeScript. Outside of that, I'm building applied AI projects and measuring them: baselines first, then claims.
+I'm a software engineer with 11 years of experience building fast, accessible web apps. Outside of that, I'm building AI projects and measuring them.
 
 - 🛠 I use daily: `.ts`, `.tsx`, `.js`, `.css`, `.html`
 - 🌍 Currently exploring: LLM evals, retrieval, and code-verified citations
